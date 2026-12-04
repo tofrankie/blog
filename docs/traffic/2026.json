@@ -1,6 +1,6 @@
 {
-  "count": 27072,
-  "uniques": 20950,
+  "count": 27117,
+  "uniques": 20990,
   "year": "2026",
   "list": [
     {
@@ -1752,13 +1752,18 @@
     },
     {
       "month": "2026-12",
-      "count": 34,
-      "uniques": 34,
+      "count": 79,
+      "uniques": 74,
       "list": [
         {
           "day": "2026-12-01",
           "count": 34,
           "uniques": 34
+        },
+        {
+          "day": "2026-12-02",
+          "count": 45,
+          "uniques": 40
         }
       ]
     }
