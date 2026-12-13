@@ -4,7 +4,7 @@
         <title>Frankie's Blog</title>
         <link>https://github.com/tofrankie/blog</link>
         <description>种一棵树，最好的时间是十年前。其次，是现在。</description>
-        <lastBuildDate>Sat, 31 Oct 2026 05:53:58 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 10:41:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -3236,10 +3236,17 @@ point2 = { x: 1, y: 2 } // ✅
 <blockquote>
 <p>键入 Manage Extensions 可以管理本地扩展</p>
 </blockquote>
+<h3>更新扩展</h3>
+<ul>
+<li>键入 Check For Extension Updates 执行更新</li>
+</ul>
+<blockquote>
+<p>注意，如果扩展使用了 <code>@raycast/api</code> v2 版本，那么 Raycast v1 是收不到扩展更新的</p>
+</blockquote>
 <h3>卸载扩展</h3>
 <ul>
-<li>键入关键词，选中要卸载的扩展，在 Action Panel 选择 Uninstall Extension。</li>
-<li>键入 Manage Extension 可管理本地扩展。</li>
+<li>键入关键词，选中要卸载的扩展，在 Action Panel 选择 Uninstall Extension</li>
+<li>键入 Manage Extension 可管理本地扩展</li>
 </ul>
 <blockquote>
 <p>在 Raycast 中卸载本地扩展（即非通过 Store 安装的扩展）时，本地扩展文件不会被删除</p>
