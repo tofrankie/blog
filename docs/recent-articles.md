@@ -1,8 +1,8 @@
 # 近期更新
 
+- [Alfred Clipboard History 回车自动粘贴失效](https://github.com/tofrankie/blog/issues/18)
 - [如何开发一个 Raycast 扩展？](https://github.com/tofrankie/blog/issues/364)
 - [Docker Basic](https://github.com/tofrankie/blog/issues/396)
-- [Alfred Clipboard History 回车自动粘贴失效](https://github.com/tofrankie/blog/issues/18)
 - [macOS 配置指南](https://github.com/tofrankie/blog/issues/31)
 - [使用 Raycast 搜索 Confluence 或 Jira](https://github.com/tofrankie/blog/issues/380)
 - [Jira 使用记录](https://github.com/tofrankie/blog/issues/357)
