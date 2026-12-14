@@ -4,7 +4,7 @@
         <title>Frankie's Blog</title>
         <link>https://github.com/tofrankie/blog</link>
         <description>种一棵树，最好的时间是十年前。其次，是现在。</description>
-        <lastBuildDate>Sat, 12 Dec 2026 10:41:13 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 05:03:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
@@ -62785,6 +62785,9 @@ cd: no such file or directory: /Users/frankie/Library/Mobile Documents/comappleC
 </blockquote>
 <p>我通过移除重新添加的方式解决了，可以继续愉快地玩耍了。</p>
 <p>The end.</p>
+<h2>20261214 更新</h2>
+<p>从 Alfred 5 升级到 Alfred 6，发现剪贴板历史不起作用了，好像是 Keep Plain Text、Keep Images、Keep File Lists 是因为这几项没有开启，重新勾选即可。</p>
+<p><a href="https://www.alfredapp.com/help/troubleshooting/clipboard-history/">Why isn't my Clipboard History working?</a></p>
 ]]></content:encoded>
             <author>tofrankie</author>
         </item>
