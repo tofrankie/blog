@@ -1,5 +1,6 @@
 # 近期更新
 
+- [图片操作记录](https://github.com/tofrankie/blog/issues/322)
 - [Alfred Clipboard History 回车自动粘贴失效](https://github.com/tofrankie/blog/issues/18)
 - [如何开发一个 Raycast 扩展？](https://github.com/tofrankie/blog/issues/364)
 - [Docker Basic](https://github.com/tofrankie/blog/issues/396)
@@ -9,4 +10,3 @@
 - [使用 VS Code + GitHub 搭建个人博客](https://github.com/tofrankie/blog/issues/327)
 - [为 Raycast AI 接入中转服务](https://github.com/tofrankie/blog/issues/393)
 - [Codex App on Intel Mac](https://github.com/tofrankie/blog/issues/388)
-- [Homebrew 使用详解](https://github.com/tofrankie/blog/issues/9)
